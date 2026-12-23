@@ -1,5 +1,6 @@
 # Python
 .venv/
+.venv312/
 __pycache__/
 *.pyc
 
@@ -16,3 +17,5 @@ __pycache__/
 
 # Downloaded datasets
 MNIST/
+
+requirements_backup.txt
